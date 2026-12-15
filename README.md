@@ -55,7 +55,7 @@ I'm a Computer Science student with a strong interest in **data engineering**. I
 
 Alongside that, I build **full-stack AI applications**, from the backend APIs to the interface, using LLMs and generative AI where they actually make a product better.
 
-I also explore **quantum computing with Qiskit**. It's a side hobby and I enjoy it for exactly that reason.
+I also explore **quantum computing with Qiskit**.
 
 <br/>
 
