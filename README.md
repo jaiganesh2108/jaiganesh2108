@@ -290,7 +290,7 @@ I also explore **quantum computing with Qiskit**.
 
 ## 🏆 HackerRank Achievements
 
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)]((https://www.hackerrank.com/profile/jaiganesh080600))
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/jaiganesh080600)
 
 </div>
 
