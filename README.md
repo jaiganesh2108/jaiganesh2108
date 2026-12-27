@@ -14,7 +14,7 @@
 
 ## About
 
-I'm a third-year Computer Science undergraduate in India. I care about the part of software most people never see: how data is **collected, moved, cleaned and served**, so everything built on it can be trusted.
+I'm a final-year Computer Science undergraduate in India. I care about the part of software most people never see: how data is **collected, moved, cleaned and served**, so everything built on it can be trusted.
 
 I carry that into **full-stack AI applications**, from backend APIs to the interface, using LLMs where they make the product better.
 
@@ -27,7 +27,13 @@ I carry that into **full-stack AI applications**, from backend APIs to the inter
 | Data pipelines and backend systems | LLM-powered tools and apps | APIs through to web and mobile interfaces |
 
 **Currently deepening:** RAG, agentic workflows and pipeline design<br/>
-**Exploring:** quantum computing with Qiskit
+**Exploring:** quantum computing and blockchain
+
+## Frontier Interests
+
+| Quantum Computing | Blockchain |
+|:--|:--|
+| Exploring quantum circuits and algorithms with Qiskit | Exploring decentralised systems and how data can be trusted across them |
 
 ## Selected Work
 
@@ -55,7 +61,8 @@ My personal site.<br/>
 |:--|:--|
 | **Languages** | Python · SQL · TypeScript · JavaScript · Java · Go |
 | **Data** | Spark · Kafka · Airflow · dbt · Databricks · Snowflake · BigQuery · Hadoop · Azure · Power BI |
-| **AI / ML** | LangChain · OpenAI · Claude · Gemini · Groq · Ollama · Hugging Face · PyTorch · TensorFlow · scikit-learn · OpenCV · NumPy · Pandas · Qiskit |
+| **AI / ML** | LangChain · OpenAI · Claude · Gemini · Groq · Ollama · Hugging Face · PyTorch · TensorFlow · scikit-learn · OpenCV · NumPy · Pandas |
+| **Quantum** | Qiskit |
 | **Backend** | FastAPI · Django · Flask · Node.js · Express · Spring |
 | **Frontend** | React · Next.js · React Native · Tailwind CSS |
 | **Databases** | PostgreSQL · MySQL · MongoDB · SQLite · Firebase |
